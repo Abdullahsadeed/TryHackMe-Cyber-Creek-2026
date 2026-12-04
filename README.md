@@ -1,0 +1,126 @@
+<div align="center">
+
+# 🏴‍☠️ TRYHACKME · CYBER CREEK
+
+### ADVENT OF CYBER 2026 — SIDE QUEST
+
+[![TryHackMe](https://img.shields.io/badge/Platform-TryHackMe-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
+[![Event](https://img.shields.io/badge/Event-Advent%20of%20Cyber-111827?style=for-the-badge)](https://tryhackme.com/)
+[![Focus](https://img.shields.io/badge/Track-Cyber%20Creek-6d28d9?style=for-the-badge)](#)
+[![Progress](https://img.shields.io/badge/Progress-1%20Room%20Completed-16a34a?style=for-the-badge)](#challenge-index)
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Reconnaissance+%2F%2F+Enumeration;Exploit+%2F%2F+Escalate+%2F%2F+Understand;One+side+quest+at+a+time..." alt="Animated typing text" />
+
+<br>
+
+**A collection of hands-on write-ups for the Cyber Creek Side Quest.**
+
+*Documenting the process, the discoveries, the exploitation paths, and the lessons learned.*
+
+</div>
+
+---
+
+## `01` · About This Repository
+
+This repository contains my write-ups for the **Cyber Creek Side Quest** from **TryHackMe Advent of Cyber 2026**.
+
+It is separate from my main Advent of Cyber room write-ups and focuses only on the Side Quest challenges.
+
+Each room gets its own directory with a detailed walkthrough, supporting screenshots, and scripts where applicable. The goal is to explain **why** each step works—not just paste commands and flags.
+
+> [!NOTE]
+> This repository is a work in progress. New room folders and write-ups will be added as I complete the challenges.
+
+## `02` · Challenge Index
+
+| Day | Room | Topics | Progress | Walkthrough |
+|:--:|---|---|:--:|---|
+| 01 | **Boot 2 Root** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-Boot-2-Root/README.md) |
+
+<div align="center">
+
+**More challenges will appear here as they are completed.**
+
+</div>
+
+## `03` · Attack Path Preview
+
+The first room, **Boot 2 Root**, followed this high-level path:
+
+```mermaid
+flowchart TD
+    A["🔎 Reconnaissance"] --> B["🌐 Web Enumeration"]
+    B --> C["🔐 Client-side Secret Discovery"]
+    C --> D["🎟️ Score Forgery"]
+    D --> E["💻 Command Injection"]
+    E --> F["👤 User Access"]
+    F --> G["🔑 Credential Discovery"]
+    G --> H["⬆️ Privilege Escalation"]
+    H --> I["🏴 Root Access"]
+    classDef startEnd fill:#172554,stroke:#38bdf8,color:#fff
+    classDef step fill:#1e293b,stroke:#64748b,color:#fff
+    class A,I startEnd
+    class B,C,D,E,F,G,H step
+```
+
+## `04` · Repository Layout
+
+```text
+TryHackMe-Cyber-Creek-2026/
+│
+├── README.md
+│
+├── Day-01-Boot-2-Root/
+│   ├── README.md
+│   ├── screenshots/
+│   └── scripts/
+│
+└── assets/
+    └── banner.png
+```
+
+| Directory / File | Purpose |
+|---|---|
+| `README.md` | Main repository overview and challenge index |
+| `Day-01-Boot-2-Root/README.md` | Full room walkthrough |
+| `screenshots/` | Supporting visual evidence |
+| `scripts/` | Custom scripts used during the room |
+| `assets/` | Repository-wide images and graphics |
+
+Future room directories will be added when those challenges are completed.
+
+## `05` · What You'll Find in the Write-ups
+
+Each walkthrough may include:
+
+- **Reconnaissance** — discovering exposed services and the attack surface.
+- **Enumeration** — investigating services, web applications, and system configuration.
+- **Initial Access** — identifying and exploiting the entry point.
+- **Privilege Escalation** — analyzing weaknesses that lead to higher privileges.
+- **Evidence** — screenshots, command output, and relevant findings.
+- **Lessons Learned** — understanding the vulnerability and its security implications.
+
+## `06` · Disclaimer
+
+These write-ups are for **educational purposes** and document activity carried out in authorized TryHackMe lab environments.
+
+All testing should remain within the scope and rules of the relevant lab. Do not use these techniques against systems without explicit authorization.
+
+---
+
+<div align="center">
+
+### `END OF TRANSMISSION`
+
+**Learn · Enumerate · Exploit · Understand**
+
+<br>
+
+Made by **Abdullah Sadeed**
+
+[GitHub Profile](https://github.com/Abdullahsadeed)
+
+</div>
