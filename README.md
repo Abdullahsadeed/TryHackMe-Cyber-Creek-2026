@@ -39,6 +39,7 @@ Each room gets its own directory with a detailed walkthrough, supporting screens
 | Day | Room | Topics | Progress | Walkthrough |
 |:--:|---|---|:--:|---|
 | 01 | **Boot 2 Root** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-Boot-2-Root/README.md) |
+| 02 | **Box office** | Video Forensics · MP4 Analysis · ELF Reconstruction · BFS | 🟢 Complete | [Open write-up →](Day-02-Box-Office/README.md) |
 
 <div align="center">
 
@@ -75,22 +76,10 @@ TryHackMe-Cyber-Creek-2026/
 │
 ├── Day-01-Boot-2-Root/
 │   ├── README.md
-│   ├── screenshots/
-│   └── scripts/
-│
-└── assets/
-    └── banner.png
+│   
+└── Day-02-Box-Office/
+    ├── README.md
 ```
-
-| Directory / File | Purpose |
-|---|---|
-| `README.md` | Main repository overview and challenge index |
-| `Day-01-Boot-2-Root/README.md` | Full room walkthrough |
-| `screenshots/` | Supporting visual evidence |
-| `scripts/` | Custom scripts used during the room |
-| `assets/` | Repository-wide images and graphics |
-
-Future room directories will be added when those challenges are completed.
 
 ## `05` · What You'll Find in the Write-ups
 
