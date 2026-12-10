@@ -40,6 +40,7 @@ Each room gets its own directory with a detailed walkthrough, supporting screens
 |:--:|---|---|:--:|---|
 | 01 | **Boot 2 Root** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-Boot-2-Root/README.md) |
 | 02 | **Box office** | Video Forensics · MP4 Analysis · ELF Reconstruction · BFS | 🟢 Complete | [Open write-up →](Day-02-Box-Office/README.md) |
+| 03 | **Doctors Orders** | OSINT · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-03-Doctors-Order/README.md) |
 
 <div align="center">
 
@@ -75,10 +76,13 @@ TryHackMe-Cyber-Creek-2026/
 ├── README.md
 │
 ├── Day-01-Boot-2-Root/
-│   ├── README.md
-│   
-└── Day-02-Box-Office/
-    ├── README.md
+│   └── README.md
+│
+├── Day-02-Box-Office/
+│   └── README.md
+│
+└── Day-03-Doctors-Order/
+    └── README.md
 ```
 
 ## `05` · What You'll Find in the Write-ups
