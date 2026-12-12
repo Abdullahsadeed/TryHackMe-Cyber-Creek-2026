@@ -40,8 +40,9 @@ Each room gets its own directory with a detailed walkthrough, supporting screens
 |:--:|---|---|:--:|---|
 | 01 | **Boot 2 Root** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-Boot-2-Root/README.md) |
 | 02 | **Box office** | Video Forensics · MP4 Analysis · ELF Reconstruction · BFS | 🟢 Complete | [Open write-up →](Day-02-Box-Office/README.md) |
-| 03 | **Doctors Orders** | OSINT · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-03-Doctors-Order/README.md) |
-
+| 03 | **Doctor's Orders** | OSINT · DICOM Forensics · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-03-Doctors-Orders/README.md) |
+| 04 | **Hand-Me-Down** | Windows Forensics · Reverse Engineering · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-04-Hand-Me-Down/README.md) |
+| 05 | **Silent Night** | Memory Forensics · DLL Analysis · RSA Cryptanalysis · TLS Decryption · RC4 | 🟢 Complete | [Open write-up →](Day-05-Silent-Night/README.md) |
 <div align="center">
 
 **More challenges will appear here as they are completed.**
@@ -81,7 +82,13 @@ TryHackMe-Cyber-Creek-2026/
 ├── Day-02-Box-Office/
 │   └── README.md
 │
-└── Day-03-Doctors-Order/
+├── Day-03-Doctors-Order/
+│   └── README.md
+│
+├── Day-04-Hand-Me-Down/
+│   └── README.md
+│
+└── Day-05-Silent-Night/
     └── README.md
 ```
 
