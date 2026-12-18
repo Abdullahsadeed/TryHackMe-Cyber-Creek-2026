@@ -38,11 +38,14 @@ Each room gets its own directory with a detailed walkthrough, supporting screens
 
 | Day | Room | Topics | Progress | Walkthrough |
 |:--:|---|---|:--:|---|
-| 01 | **Boot 2 Root** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-Boot-2-Root/README.md) |
-| 02 | **Box office** | Video Forensics · MP4 Analysis · ELF Reconstruction · BFS | 🟢 Complete | [Open write-up →](Day-02-Box-Office/README.md) |
-| 03 | **Doctor's Orders** | OSINT · DICOM Forensics · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-03-Doctors-Orders/README.md) |
+| 01 | **The Unwinnable Game** | Recon · Web Exploitation · Command Injection · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-01-The-Unwinnable-Game/README.md) |
+| 02 | **Box Office** | Video Forensics · MP4 Analysis · ELF Reconstruction · BFS | 🟢 Complete | [Open write-up →](Day-02-Box-Office/README.md) |
+| 03 | **Doctor's Orders** | OSINT · DICOM Forensics · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-03-Doctors-Order/README.md) |
 | 04 | **Hand-Me-Down** | Windows Forensics · Reverse Engineering · Privilege Escalation | 🟢 Complete | [Open write-up →](Day-04-Hand-Me-Down/README.md) |
 | 05 | **Silent Night** | Memory Forensics · DLL Analysis · RSA Cryptanalysis · TLS Decryption · RC4 | 🟢 Complete | [Open write-up →](Day-05-Silent-Night/README.md) |
+| 06 | **Matryoshka** | Boot2Root · Web Exploitation · SSTI · Service Enumeration · Container Investigation | 🟢 Complete | [Open write-up →](Day-06-Matryoshka/README.md) |
+| 07 | **Peak 404: Summit Not Found** | Boot2Root · Web Recon · Authentication · Access Control · Multi-Path Progression | 🟢 Complete | [Open write-up →](Day-07-Peak-404-Summit-Not-Found/README.md) |
+
 <div align="center">
 
 **More challenges will appear here as they are completed.**
@@ -88,9 +91,16 @@ TryHackMe-Cyber-Creek-2026/
 ├── Day-04-Hand-Me-Down/
 │   └── README.md
 │
-└── Day-05-Silent-Night/
+├── Day-05-Silent-Night/
+│   └── README.md
+│
+├── Day-06-Matryoshka/
+│   └── README.md
+│
+└── Day-07-Peak-404-Summit-Not-Found/
     └── README.md
 ```
+
 
 ## `05` · What You'll Find in the Write-ups
 
