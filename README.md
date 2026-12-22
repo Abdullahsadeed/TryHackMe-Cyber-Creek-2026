@@ -45,6 +45,7 @@ Each room gets its own directory with a detailed walkthrough, supporting screens
 | 05 | **Silent Night** | Memory Forensics · DLL Analysis · RSA Cryptanalysis · TLS Decryption · RC4 | 🟢 Complete | [Open write-up →](Day-05-Silent-Night/README.md) |
 | 06 | **Matryoshka** | Boot2Root · Web Exploitation · SSTI · Service Enumeration · Container Investigation | 🟢 Complete | [Open write-up →](Day-06-Matryoshka/README.md) |
 | 07 | **Peak 404: Summit Not Found** | Boot2Root · Web Recon · Authentication · Access Control · Multi-Path Progression | 🟢 Complete | [Open write-up →](Day-07-Peak-404-Summit-Not-Found/README.md) |
+| 08 | **The Stream** | AI & Cloud · Prompt Injection · CI/CD · OIDC · Azure · AWS · Cloud Pivoting | 🟢 Complete | [Open write-up →](Day-08-The-Stream/README.md) |
 
 <div align="center">
 
@@ -98,6 +99,9 @@ TryHackMe-Cyber-Creek-2026/
 │   └── README.md
 │
 └── Day-07-Peak-404-Summit-Not-Found/
+│    └── README.md
+│
+└── Day-08-The-Stream/
     └── README.md
 ```
 
